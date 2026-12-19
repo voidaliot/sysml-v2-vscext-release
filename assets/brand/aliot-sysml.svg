@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="sysml-title sysml-description">
+  <title id="sysml-title">SysML v2, circle with hollow halo</title>
+  <desc id="sysml-description">Circular website and diagram command icon. A filled disc, an open halo gap, a fine outer ring, and a faint aura. No star, system grid, or corner bubble.</desc>
+  <defs>
+    <linearGradient id="sysml-surface" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3070da"/><stop offset="1" stop-color="#2364c6"/>
+    </linearGradient>
+  </defs>
+  <circle id="sysml-aura" cx="32" cy="32" r="31" fill="#2364c6" fill-opacity=".13"/>
+  <circle id="sysml-halo" cx="32" cy="32" r="29.5" stroke="#2364c6" stroke-width="1" stroke-opacity=".6"/>
+  <circle id="sysml-disc" cx="32" cy="32" r="27" fill="url(#sysml-surface)"/>
+  <path d="M32 29v6" stroke="#ffffff" stroke-width="3" stroke-linecap="square" stroke-linejoin="round"/><rect x="21" y="15.536" width="22" height="13.464" rx="3.4" fill="#ffffff"/><rect x="21.5" y="35" width="21" height="11.6" rx="0" fill="#ffffff"/>
+</svg>

@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/brand/aliot-light.png" width="88" height="88" alt="Aliot"></p>
+<p align="center"><img src="assets/brand/aliot-sysml.svg" width="88" height="88" alt="Aliot SysML v2"></p>
 
 # Aliot SysML v2
 
